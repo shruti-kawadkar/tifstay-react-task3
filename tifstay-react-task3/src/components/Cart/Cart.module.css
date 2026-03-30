@@ -1,0 +1,42 @@
+.container{
+  display:flex;
+  flex-direction: column;
+ 
+}
+.heading{
+  margin-bottom: 15px;
+  color: white;
+}
+.item{
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 10px;
+  margin-bottom: 10px;
+  background-color: #e0a8a8;
+  text-align: center;
+
+}
+.qtybtn{
+  padding: 4px 8px;
+  margin: 0 5px;
+  cursor: pointer;
+}
+.removebtn{
+  margin-top: 5px;
+  padding: 4px 8px;
+  background: red;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+.summary{
+  margin-top: 15px;
+  background-color: #c3ece3;
+  text-align: center;
+  height: 300px;
+}
+.success{
+  color: rgb(9, 65, 9);
+  margin-top: 10px;
+  font-size: 25px;
+  font-weight: bold;
+}

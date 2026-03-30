@@ -1,0 +1,17 @@
+.container{
+  display: flex;
+  height: 1000px;
+}
+
+.left{
+  width: 60%;
+  padding: 20px;
+  border-right: 1px solid #ccc;
+}
+.right{
+  width: 40%;
+  padding: 20px;
+}
+body{
+  background-image: linear-gradient(to bottom right,rgb(45, 9, 50), rgb(80, 148, 183));
+}
